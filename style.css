@@ -1,0 +1,116 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(280deg,rgba(128, 0, 128, 0.186),rgba(198, 91, 109, 0.564));
+    display: grid;
+    place-content: center;
+}
+.container{
+    width: 400px;
+    padding: 15px 20px;
+    background: whitesmoke;
+    border-radius: 5px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.592);
+}
+.container .title{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    margin-bottom: 20px;
+
+}
+.container .title h2{
+    font-size: 1.2em;
+    background: linear-gradient(280deg,purple,rgb(198, 91, 109));
+    color: transparent;
+    background-clip: text;
+}
+.container .title i{
+    font-size: 1.2em;
+    background: linear-gradient(280deg,rgb(198, 91, 109),purple);
+    color: transparent;
+    background-clip: text;
+}
+.container .input-field{
+    width: 100%;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 0;
+    border: 2px solid rgb(198, 91, 109);
+    border-radius: 5px;
+    overflow: hidden;
+}
+.container .input-field input{
+    width: 70%;
+    
+    padding: 5px 10px;
+    border: none;
+    outline: none;
+    
+}
+.container .input-field button{
+    width: 30%;
+    font-weight: 600;
+    padding: 10px;
+    background: rgb(198, 91, 109);
+    color: black;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+.container .input-field button:hover{
+    background: rgb(170, 47, 68);
+    color: black;
+}
+.container .list-items{
+    width: 100%;
+    max-height: 350px;
+    overflow-y: auto;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+    gap: 8px;
+}
+.container .list-items .task{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all ease-in 0.2s;
+    padding: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.container .list-items .task:hover{
+    background:rgba(198, 91, 109, 0.621) ;
+}
+.container .list-items .task.checked p{
+    text-decoration: line-through;
+    color: gray;
+}
+.container .list-items .task.checked .fa-circle{
+    color: red;
+}
+.container .list-items .task .task-details{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+}
+.disabled{
+    font-weight: bold;
+    padding: 10px;
+    text-align: center;
+}
